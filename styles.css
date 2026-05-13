@@ -1,12 +1,12 @@
 :root {
-  --primary: #d68a26;
-  --accent: #7a4a0e;
+  --primary: #0072ff;
+  --accent: #003a85;
   --bg: #fafaf7;
   --text: #1a1a1a;
   --muted: #555;
-  --line: #e8e2d3;
+  --line: #cfdcf2;
   --card: #fff;
-  --soft: #faf4e8;
+  --soft: #eaf2ff;
   --warn: #d6432a;
   --good: #2c8f4c;
 }
